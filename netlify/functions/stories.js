@@ -18,7 +18,7 @@ export default async (req) => {
   }
   const interviews = approved.map(toInterview);
   return new Response(
-    JSON.stringify({ source: "Trace community stories", interview_count: interviews.length, interviews }),
+    JSON.stringify({ source: "TRaCE Explorer community stories", interview_count: interviews.length, interviews }),
     { headers: { ...headers, "Content-Type": "application/json" } }
   );
 };
