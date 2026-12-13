@@ -27,6 +27,11 @@
           Type whatever is actually on your mind - or drop in an essay, a resume,
           whatever's around. Real people who once stood where you're standing will answer back.
         </p>
+        <p class="session-load">
+          <button type="button" id="loadSessionButton" class="session-load-button">Continue a saved session</button>
+          <input type="file" id="sessionFileInput" accept=".json,application/json" hidden />
+          <span id="sessionFileStatus" class="session-load-status" role="status"></span>
+        </p>
       </header>
 
       <div id="reflectionBar" class="reflection-bar" hidden>
@@ -69,6 +74,7 @@
         </div>
 
         <div id="quoteFeed" class="quote-feed" aria-label="Matching voices" aria-live="polite" hidden></div>
+        <p class="share-cta">Did you do graduate work? <a href="share.html">Share your story</a></p>
       </section>
 
       <div id="readerPanel" class="reader-panel" aria-hidden="true">
@@ -97,5 +103,6 @@
     </main>
 
     <script src="onboarding.js"></script>
+    <script src="session-file.js"></script>
   </body>
 </html>
